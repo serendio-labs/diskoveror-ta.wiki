@@ -1,6 +1,5 @@
-# **Sentiment Extraction**
 
-Te sentiment extraction algorithm is developed at Serendio to extract the sentiment of a given input text. The output is given in the form of an Integer value between -5 to 5, where -5 represents very negative and +5 represents very positive.  
+The sentiment extraction algorithm is helpful in extracting the sentiment of a given input text. The output is given in the form of an Integer value between -5 to 5, where -5 represents very negative and +5 represents very positive sentiment.
 
 ### **Text categories handled for Sentiment Extraction**
 
