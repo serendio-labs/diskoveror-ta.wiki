@@ -6,4 +6,4 @@
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file
 
 ###  To display the Results based on Program input
->    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -all
+>    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar 
