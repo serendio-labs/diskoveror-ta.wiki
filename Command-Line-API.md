@@ -13,7 +13,7 @@ analyze, text, file
 The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with any of the components to give the desired output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the expected output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
 
 ####  OPTIONS
-**for Program Input**
+######for Program Input
   
 **-analyze Entity**
 
