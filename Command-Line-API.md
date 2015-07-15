@@ -19,39 +19,50 @@ The analyze option consists of components namely Entity, Sentiment, Topic, all. 
 Interprets only the Entity component for the given program input.
               
 -analyze Sentiment
+
 Interprets only the Sentiment component for the given program input.
 
 -analyze Topic
-         Interprets only the Topic component for the given program input.
+         
+Interprets only the Topic component for the given program input.
 
 -analyze all
-         Interprets all of the components for the given program input.
+         
+Interprets all of the components for the given program input.
 
 **Text Input**
 -text "" -analyze Entity
-         Interprets only the Entity component for the given text input.
+         
+Interprets only the Entity component for the given text input.
 
 -text "" -analyze Sentiment
-         Interprets only the Sentiment component for the given text input.
+         
+Interprets only the Sentiment component for the given text input.
 
 -text "" -analyze Topic
-         Interprets only the Topic component for the given text input.
+         
+Interprets only the Topic component for the given text input.
 
 -text "" -analyze all
-         Interprets all of the components for the given text input.
+         
+Interprets all of the components for the given text input.
 
 **File Input**
 -file file.txt -analyze Entity
-         Interprets only the Entity component for the given file input.
+         
+Interprets only the Entity component for the given file input.
 
 -text file.txt -analyze Sentiment
-         Interprets only the Sentiment component for the given file input.
+         
+Interprets only the Sentiment component for the given file input.
 
 -text file.txt -analyze Topic
-         Interprets only the Topic component for the given file input.
+         
+Interprets only the Topic component for the given file input.
 
 -text file.txt -analyze all
-         Interprets all of the components for the given file input.
+         
+Interprets all of the components for the given file input.
 
 ####  SAMPLE OUTPUT
 Text Analytics output : 
