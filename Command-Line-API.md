@@ -47,9 +47,26 @@ Example Usage
 
 #### SAMPLE OUTPUT
 Run the following commands from the command line
-1.>     /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
- 
+>     /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
+
+1. Text Analytics output : 
+{
+  "entity_general": {
+    "Location": [
+      "miami"
+    ],
+    "Person": [
+      "lewis hamilton"
+    ]
+  },
+  "text_information": {
+    "sentiment": [
+      "2"
+    ]
+  }
+}
+
 
 
 
