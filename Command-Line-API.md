@@ -11,101 +11,39 @@ analyze, text, file
 -file [options] 
 
 #### DESCRIPTION
+The command Line API 
 
 The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the desired output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
 
 ####  OPTIONS
 
-###### for Program Input
-  
-**-analyze Entity**
+**-analyze**
 
-Interprets only the Entity component for the given program input.
-              
-**-analyze Sentiment**
+Compatible values
 
-Interprets only the Sentiment component for the given program input.
+* Entity
+* Sentiment
+* Topic
+* all
 
-**-analyze Topic**
-         
-Interprets only the Topic component for the given program input.
+Example Usage
 
-**-analyze all**
-         
-Interprets all of the components for the given program input.
+* -analyze Entity
+* -analyze all
 
-######for Text Input
+**-text**
 
-**-text " " -analyze Entity**
-         
-Interprets only the Entity component for the given text input.
+Example Usage
 
-**-text " " -analyze Sentiment**
-         
-Interprets only the Sentiment component for the given text input.
+* -text " " -analyze Entity
+* -text " " -analyze all
 
-**-text " " -analyze Topic**
-         
-Interprets only the Topic component for the given text input.
+**-file**
 
-**-text " " -analyze all**
-         
-Interprets all of the components for the given text input.
+Example Usage
 
-######for File Input
-
-**-file file.txt -analyze Entity**
-         
-Interprets only the Entity component for the given file input.
-
-**-text file.txt -analyze Sentiment**
-         
-Interprets only the Sentiment component for the given file input.
-
-**-text file.txt -analyze Topic**
-         
-Interprets only the Topic component for the given file input.
-
-**-text file.txt -analyze all**
-         
-Interprets all of the components for the given file input.
-
-####  SAMPLE OUTPUT
-Text Analytics output : 
-{
-  "entity_general": {
-    "Location": [
-      "miami"
-    ],
-    "Person": [
-      "lewis hamilton"
-    ]
-  },
-  "text_information": {
-    "topics": [
-      "business",
-      "entertainment",
-      "news",
-      "sports"
-    ],
-    "sentiment": [
-      "2"
-    ]
-  }
-}
-
-       
-
-
-
-
-
-
-
-
-
-
-
+* -file file.txt -analyze Entity
+* -file file.txt -analyze all
 
 
 
