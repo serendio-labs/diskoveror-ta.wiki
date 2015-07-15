@@ -48,7 +48,7 @@ Example Usage
 #### SAMPLE OUTPUT
 Run the following commands from the command line
 
->     /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
+> /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
  Text Analytics output : 
 {
@@ -67,7 +67,7 @@ Run the following commands from the command line
   }
 }
 
->    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
+> /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
 
 Text Analytics output : 
 {
