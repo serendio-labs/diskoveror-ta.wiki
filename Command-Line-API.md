@@ -11,9 +11,8 @@ analyze, text, file
 -file [options] 
 
 #### DESCRIPTION
-The command Line API 
-
-The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the desired output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
+The command Line API helps to extract specific or all of the results from the text analytics output.
+The command Line API can be fed with options such as analyze, text and file. The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The file refers to the file input given through command line. 
 
 ####  OPTIONS
 
