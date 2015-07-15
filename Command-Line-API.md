@@ -31,7 +31,7 @@ Interprets only the Topic component for the given program input.
          
 Interprets all of the components for the given program input.
 
-##### for Text Input
+#####for Text Input
 
 **-text "" -analyze Entity**
          
@@ -49,7 +49,7 @@ Interprets only the Topic component for the given text input.
          
 Interprets all of the components for the given text input.
 
-**for File Input**
+#####for File Input
 
 **-file file.txt -analyze Entity**
          
