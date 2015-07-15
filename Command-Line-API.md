@@ -1,3 +1,8 @@
+## **Compiling DisKoveror TA Engine**
+To package it in a single executable jar for distribution (.jar file), the following command has to be run from the command line.
+>      /diskoveror-ta$ mvn package dependency:copy-dependencies clean
+
+## **Execution**
 ###  To display the Results based on Command Line input(Text)
 * **To display all the results, run the following commands from the command line:**
 
