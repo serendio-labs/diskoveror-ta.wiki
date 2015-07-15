@@ -3,6 +3,35 @@ To package it in a single executable jar for distribution (.jar file), the follo
 >      /diskoveror-ta$ mvn package dependency:copy-dependencies clean
 
 ## **Execution**
+###  To display the Results based on Command Line input(Default)
+* **To display all the results, run the following commands from the command line:**
+
+>    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar
+
+#####   Output
+Text Analytics output : 
+{
+  "entity_general": {
+    "Location": [
+      "miami"
+    ],
+    "Person": [
+      "lewis hamilton"
+    ]
+  },
+  "text_information": {
+    "topics": [
+      "business",
+      "entertainment",
+      "news",
+      "sports"
+    ],
+    "sentiment": [
+      "2"
+    ]
+  }
+}
+
 ###  To display the Results based on Command Line input(Text)
 * **To display all the results, run the following commands from the command line:**
 
