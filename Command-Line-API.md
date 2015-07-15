@@ -3,8 +3,8 @@
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
 
-  ##### Output
-  Text Analytics output : 
+#####   Output
+        Text Analytics output : 
 {
   "entity_general": {
     "Location": [
