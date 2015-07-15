@@ -14,7 +14,7 @@ The analyze option consists of components namely Entity, Sentiment, Topic, all. 
 
 ####  OPTIONS
 **Program Input**  
--analyze Entity
+**-analyze Entity**
 
 Interprets only the Entity component for the given program input.
               
