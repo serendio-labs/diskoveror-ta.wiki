@@ -50,7 +50,7 @@ Run the following commands from the command line
 
 >     /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
-1. Text Analytics output : 
+ Text Analytics output : 
 {
   "entity_general": {
     "Location": [
@@ -67,6 +67,20 @@ Run the following commands from the command line
   }
 }
 
+>      /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
+
+Text Analytics output : 
+{
+  "entity_general": {
+    "Location": [
+      "south africa"
+    ],
+    "Person": [
+      "sachin tendulakar"
+    ]
+  }
+}
+  
 
 
 
