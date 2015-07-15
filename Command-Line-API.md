@@ -18,13 +18,13 @@
 
 ###### for Program Input
   
-**-analyze Entity**
+      **-analyze Entity**
 
-Interprets only the Entity component for the given program input.
+          Interprets only the Entity component for the given program input.
               
-**-analyze Sentiment**
+      **-analyze Sentiment**
 
-Interprets only the Sentiment component for the given program input.
+          Interprets only the Sentiment component for the given program input.
 
 **-analyze Topic**
          
