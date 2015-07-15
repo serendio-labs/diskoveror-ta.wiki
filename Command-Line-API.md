@@ -1,16 +1,3 @@
-#### NAME
-
-analyze, text, file
-
-#### SYNOPSIS
-
--analyze [options]
-
--text [options]
-
--file [options] 
-
-#### DESCRIPTION
 The command Line API helps to extract specific or all of the results from the text analytics output.
 The command Line API can be fed with options such as analyze, text and file. The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The file refers to the file input given through command line. 
 
@@ -34,8 +21,8 @@ Example Usage
 
 Example Usage
 
-* -text " " -analyze Entity
-* -text " " -analyze all
+* -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
+* -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
 
 **-file**
 
