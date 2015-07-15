@@ -13,54 +13,57 @@ analyze, text, file
 The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with any of the components to give the desired output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the expected output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
 
 ####  OPTIONS
-**Program Input**  
+** for Program Input**
+  
 **-analyze Entity**
 
 Interprets only the Entity component for the given program input.
               
--analyze Sentiment
+**-analyze Sentiment**
 
 Interprets only the Sentiment component for the given program input.
 
--analyze Topic
+**-analyze Topic**
          
 Interprets only the Topic component for the given program input.
 
--analyze all
+**-analyze all**
          
 Interprets all of the components for the given program input.
 
 **Text Input**
--text "" -analyze Entity
+
+**-text "" -analyze Entity**
          
 Interprets only the Entity component for the given text input.
 
--text "" -analyze Sentiment
+**-text "" -analyze Sentiment**
          
 Interprets only the Sentiment component for the given text input.
 
--text "" -analyze Topic
+**-text "" -analyze Topic**
          
 Interprets only the Topic component for the given text input.
 
--text "" -analyze all
+**-text "" -analyze all**
          
 Interprets all of the components for the given text input.
 
 **File Input**
--file file.txt -analyze Entity
+
+**-file file.txt -analyze Entity**
          
 Interprets only the Entity component for the given file input.
 
--text file.txt -analyze Sentiment
+**-text file.txt -analyze Sentiment**
          
 Interprets only the Sentiment component for the given file input.
 
--text file.txt -analyze Topic
+**-text file.txt -analyze Topic**
          
 Interprets only the Topic component for the given file input.
 
--text file.txt -analyze all
+**-text file.txt -analyze all**
          
 Interprets all of the components for the given file input.
 
