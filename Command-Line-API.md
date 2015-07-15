@@ -1,30 +1,30 @@
 #### NAME
 
-         analyze, text, file
+analyze, text, file
 
 #### SYNOPSIS
 
-        -analyze [options]
+-analyze [options]
 
-        -text [options]
+-text [options]
 
-        -file [options] 
+-file [options] 
 
 #### DESCRIPTION
 
- The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the desired output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
+The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The text with analyze and its components can be used to give the desired output. The file refers to the file input given through command line. The file with analyze and its components can be used to give the desired result.  
 
 ####  OPTIONS
 
 ###### for Program Input
   
-      **-analyze Entity**
+**-analyze Entity**
 
-          Interprets only the Entity component for the given program input.
+Interprets only the Entity component for the given program input.
               
-      **-analyze Sentiment**
+**-analyze Sentiment**
 
-          Interprets only the Sentiment component for the given program input.
+Interprets only the Sentiment component for the given program input.
 
 **-analyze Topic**
          
