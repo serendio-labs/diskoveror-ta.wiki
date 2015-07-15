@@ -46,8 +46,10 @@ Example Usage
 * -file file.txt -analyze all
 
 #### SAMPLE OUTPUT
+Run the following commands from the command line
+1.>     /diskoveror-ta$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
-1. 
+ 
 
 
 
