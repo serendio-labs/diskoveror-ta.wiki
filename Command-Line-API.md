@@ -36,19 +36,19 @@ Interprets all of the components for the given program input.
 
 ######for Text Input
 
-**-text "" -analyze Entity**
+**-text " " -analyze Entity**
          
 Interprets only the Entity component for the given text input.
 
-**-text "" -analyze Sentiment**
+**-text " " -analyze Sentiment**
          
 Interprets only the Sentiment component for the given text input.
 
-**-text "" -analyze Topic**
+**-text " " -analyze Topic**
          
 Interprets only the Topic component for the given text input.
 
-**-text "" -analyze all**
+**-text " " -analyze all**
          
 Interprets all of the components for the given text input.
 
