@@ -30,7 +30,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity   
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -47,7 +47,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Sentiment
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -61,7 +61,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Topic
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -78,7 +78,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze all
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -105,7 +105,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Entity
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -123,7 +123,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Sentiment
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -137,7 +137,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Topic
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -153,7 +153,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -181,7 +181,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Entity
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -198,7 +198,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Sentiment
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -212,7 +212,7 @@ Text Analytics output :
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Topic
 
-#### Output
+##### Output
 Text Analytics output : 
 {
   "text_information": {
