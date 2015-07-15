@@ -5,7 +5,9 @@ analyze, text, file
 #### SYNOPSIS
 
 -analyze [options]
+
 -text [options]
+
 -file [options] 
 
 #### DESCRIPTION
