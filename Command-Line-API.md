@@ -1,6 +1,6 @@
 #### NAME
 
-analyze, text, file
+         analyze, text, file
 
 #### SYNOPSIS
 
