@@ -26,7 +26,7 @@
   }
 }       
 
-* To display only the Entity Result, run the following commands from the command line:
+* **To display only the Entity Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity   
 
@@ -43,7 +43,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Sentiment Result, run the following commands from the command line:
+* **To display only the Sentiment Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Sentiment
 
@@ -57,7 +57,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Topic Result, run the following commands from the command line:
+* **To display only the Topic Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Topic
 
@@ -74,7 +74,7 @@ Text Analytics output :
 }
 
 ###  To display the Results based on Command Line input(File)
-* To display all the results, run the following commands from the command line:
+* **To display all the results, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze all
 
@@ -101,7 +101,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Entity Result, run the following commands from the command line:
+* **To display only the Entity Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Entity
 
@@ -119,7 +119,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Sentiment Result, run the following commands from the command line:
+* **To display only the Sentiment Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Sentiment
 
@@ -133,7 +133,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Topic Result, run the following commands from the command line:
+* **To display only the Topic Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -file hello.txt -analyze Topic
 
@@ -149,7 +149,7 @@ Text Analytics output :
 }
 
 ###  To display the Results based on Program input
-* To display all the results, run the following commands from the command line:
+* **To display all the results, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all
 
@@ -177,7 +177,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Entity Result, run the following commands from the command line:
+* **To display only the Entity Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Entity
 
@@ -194,7 +194,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Sentiment Result, run the following commands from the command line:
+* **To display only the Sentiment Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Sentiment
 
@@ -208,7 +208,7 @@ Text Analytics output :
   }
 }
 
-* To display only the Topic Result, run the following commands from the command line:
+* **To display only the Topic Result, run the following commands from the command line:**
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze Topic
 
