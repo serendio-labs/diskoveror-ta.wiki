@@ -45,5 +45,9 @@ Example Usage
 * -file file.txt -analyze Entity
 * -file file.txt -analyze all
 
+#### SAMPLE OUTPUT
+
+1. 
+
 
 
