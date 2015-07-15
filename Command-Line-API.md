@@ -1,6 +1,5 @@
-###  Run the following commands from the command line
 ###  To display the Results based on Command Line input
-* To display all the results
+* To display all the results, run the following commands from the command line:
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
 
@@ -27,10 +26,11 @@ Text Analytics output :
   }
 }
 
-* To display only the Entity Result
+* To display only the Entity Result, run the following commands from the command line:
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity   
 
+### Output
 Text Analytics output : 
 {
   "entity_general": {
@@ -43,10 +43,11 @@ Text Analytics output :
   }
 }
 
-* To display only the Sentiment Result
+* To display only the Sentiment Result, run the following commands from the command line:
 
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Sentiment
 
+### Output
 Text Analytics output : 
 {
   "text_information": {
@@ -56,10 +57,11 @@ Text Analytics output :
   }
 }
 
-* To display only the Topic Result
-   
+* To display only the Topic Result, run the following commands from the command line:
+
 >    /diskoveror-ta/target$ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Topic
 
+### Output
 Text Analytics output : 
 {
   "text_information": {
