@@ -9,9 +9,11 @@ public String tagUniqueTextAnalyticsComponentsINJSON(String sDoc,TAConfig config
 There are two parameters namely
 
 * sDoc:
+
 The sDoc is of type String
 
 * config:
+
 The config is of type TAConfig
 
 **TAConfig config = new TAConfig()**
