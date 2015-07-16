@@ -10,6 +10,6 @@ java.util.set Package is used here. This interface represents an unordered colle
                              
 java.util.TreeSet Package is used here. This class implements SortedSet, provides support for all optional methods and guarantees that the elements of the set can be enumerated in ascending order.
 
-* for config.analysisConfig.get("Topic") == "TRUE"
+* for config.analysisConfig.get("Sentiment") == "TRUE"
                              
 java.util.TreeSet Package is used here.
