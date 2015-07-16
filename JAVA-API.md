@@ -10,11 +10,10 @@ There are two parameters namely
 
 * **sDoc:**
 
-The sDoc is of type String
 
 * **config:**
 
-Example of using Java API to analyze given text :+1: 
+**Example of using Java API to analyze given text :+1:** 
 
 >  String example = "Sachin Tendulkar was the winner of Worldcup event in South AFrica during the year 2014"
 
