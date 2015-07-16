@@ -1,6 +1,7 @@
-JAVA API is a set of routines, protocols and tools for building software applications. It defines functionalities that are independent of their respective implementations, which allow definitions and implementations to vary without compromising the Interface. We use the method along with their parameters to set the configuration. 
+JAVA API is a set of routines, protocols and tools for building software applications. It defines functionalities that are independent of their respective implementations, which allow definitions and implementations to vary without compromising the Interface. We use the methods along with their parameters to set the configuration. 
 
 #### METHOD SPECIFICATION:
+
 tagUniqueTextAnalyticsComponentsINJSON
 
 **PARAMETERS:**
