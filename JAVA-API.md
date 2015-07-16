@@ -8,11 +8,11 @@ public String tagUniqueTextAnalyticsComponentsINJSON(String sDoc,TAConfig config
 
 There are two parameters namely
 
-* sDoc:
+* **sDoc:**
 
 The sDoc is of type String
 
-* config:
+* **config:**
 
 The config is of type TAConfig
 
