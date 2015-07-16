@@ -30,6 +30,31 @@ Example of using Java API to analyze given text :+1:
 
 >  System.out.println(obj.tagUniqueTextAnalyticsComponentsINJSON(example, config))
 
+#### SAMPLE OUTPUT:
+Text Analytics output : 
+{
+  "entity_general": {
+    "Location": [
+      "south africa"
+    ],
+    "Person": [
+      "sachin tendulakar"
+    ]
+  },
+  "text_information": {
+    "topics": [
+      "beauty",
+      "entertainment",
+      "general"
+    ],
+    "sentiment": [
+      "3"
+    ]
+  }
+}
+
+
+
 
 
 
