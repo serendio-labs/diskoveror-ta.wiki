@@ -7,24 +7,24 @@ tagUniqueTextAnalyticsComponentsINJSON(String sDoc,TAConfig config)
 **SETTING PARAMETERS**
 config.analysisConfig.put("Entity", "TRUE");
 {
-* TAConfig config = new TAConfig();
-* DocSentObject doc = tagTextAnalyticsComponents(sDoc, config);
-* DocumentObject docObject = aggregateDocumentComponentsFromSentences(doc);
-* EntityAPISet apiSet = EntityUtils.getEntitySet(docObject);
-* apiOut.entity_general = apiSet;
-* entity_set.add(entity_general);
+TAConfig config = new TAConfig();
+ DocSentObject doc = tagTextAnalyticsComponents(sDoc, config);
+ DocumentObject docObject = aggregateDocumentComponentsFromSentences(doc);
+ EntityAPISet apiSet = EntityUtils.getEntitySet(docObject);
+ apiOut.entity_general = apiSet;
+ entity_set.add(entity_general);
 }
 
 config.analysisConfig.put("Topic", "TRUE");
 {
-* String topics_temp = TopicThriftClient.getTopics(sDoc);
-* topic_set.add(topic);
+ String topics_temp = TopicThriftClient.getTopics(sDoc);
+ topic_set.add(topic);
 }
 
 config.analysisConfig.put("Sentiment", "TRUE");
 {
-* apiOut.text_information.sentiment = senti_set;
-* senti_set.add(senti_temp);
+ apiOut.text_information.sentiment = senti_set;
+ senti_set.add(senti_temp);
 }
 
 
