@@ -6,7 +6,7 @@ tagUniqueTextAnalyticsComponentsINJSON(String sDoc,TAConfig config)
 
 **SETTING PARAMETERS**
 
-config.analysisConfig.put("Entity", "TRUE");
+**config.analysisConfig.put("Entity", "TRUE");**
 {
 
 TAConfig config = new TAConfig();
@@ -23,16 +23,24 @@ entity_set.add(entity_general);
 
 }
 
-config.analysisConfig.put("Topic", "TRUE");
+**config.analysisConfig.put("Topic", "TRUE");**
+
 {
+
  String topics_temp = TopicThriftClient.getTopics(sDoc);
+
  topic_set.add(topic);
+
 }
 
-config.analysisConfig.put("Sentiment", "TRUE");
+**config.analysisConfig.put("Sentiment", "TRUE");**
+
 {
+
  apiOut.text_information.sentiment = senti_set;
+
  senti_set.add(senti_temp);
+
 }
 
 
