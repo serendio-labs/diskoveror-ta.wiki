@@ -5,14 +5,22 @@ JAVA API is a set of routines, protocols and tools for building software applica
 tagUniqueTextAnalyticsComponentsINJSON(String sDoc,TAConfig config)
 
 **SETTING PARAMETERS**
+
 config.analysisConfig.put("Entity", "TRUE");
 {
+
 TAConfig config = new TAConfig();
- DocSentObject doc = tagTextAnalyticsComponents(sDoc, config);
- DocumentObject docObject = aggregateDocumentComponentsFromSentences(doc);
- EntityAPISet apiSet = EntityUtils.getEntitySet(docObject);
- apiOut.entity_general = apiSet;
- entity_set.add(entity_general);
+
+DocSentObject doc = tagTextAnalyticsComponents(sDoc, config);
+
+DocumentObject docObject = aggregateDocumentComponentsFromSentences(doc);
+
+EntityAPISet apiSet = EntityUtils.getEntitySet(docObject);
+
+apiOut.entity_general = apiSet;
+
+entity_set.add(entity_general);
+
 }
 
 config.analysisConfig.put("Topic", "TRUE");
