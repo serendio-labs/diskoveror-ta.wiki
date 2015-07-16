@@ -14,18 +14,15 @@ The sDoc is of type String
 
 * **config:**
 
-The config is of type TAConfig
+Example of using Java API to analyze given text :+1: 
 
-**TAConfig config = new TAConfig()**
-
->       /diskoveror-ta$ config.analysisConfig.put("Entity", "TRUE")
-
-
->      /diskoveror-ta$ config.analysisConfig.put("Sentiment", "TRUE")
-
-
->      /diskoveror-ta$ config.analysisConfig.put("Topic", "TRUE")
-
+>  String example = "Sachin Tendulkar was the winner of Worldcup event in South AFrica during the year 2014"
+>  TextManager obj = new TextManager();
+>  TAConfig config = new TAConfig()
+>  config.analysisConfig.put("Entity", "TRUE")
+>  config.analysisConfig.put("Sentiment", "TRUE")
+>  config.analysisConfig.put("Topic", "TRUE")
+>  System.out.println(obj.tagUniqueTextAnalyticsComponentsINJSON(example, config))
 
 
 
