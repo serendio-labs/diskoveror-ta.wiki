@@ -3,10 +3,13 @@ JAVA API is a set of routines, protocols and tools for building software applica
 PACKAGES:
 
 * for config.analysisConfig.get("Entity") == "TRUE"
-                             java.util.set Package is used here. This interface represents an unordered collection of objects that contains no duplicate elements. 
+                             
+java.util.set Package is used here. This interface represents an unordered collection of objects that contains no duplicate elements. 
 
 * for config.analysisConfig.get("Topic") == "TRUE"
-                             java.util.TreeSet Package is used here. This class implements SortedSet, provides support for all optional methods and guarantees that the elements of the set can be enumerated in ascending order.
+                             
+java.util.TreeSet Package is used here. This class implements SortedSet, provides support for all optional methods and guarantees that the elements of the set can be enumerated in ascending order.
 
 * for config.analysisConfig.get("Topic") == "TRUE"
-                             java.util.TreeSet Package is used here.
+                             
+java.util.TreeSet Package is used here.
