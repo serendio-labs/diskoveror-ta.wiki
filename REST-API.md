@@ -50,6 +50,7 @@ Specifies the entities that are required to be extracted from the input text. De
 **inputtext (Mandatory)**
 
 The input to the diskoveror text analytics modules.
+
 **Example:**
 
        inputtext=”This sentence is given for example. Bill Gates is a co-founder of Microsoft”
