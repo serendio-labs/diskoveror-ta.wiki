@@ -1,15 +1,40 @@
-JAVA API is a set of routines, protocols and tools for building software applications. It defines functionalities that are independent of their respective implementations, which allow definitions and implementations to vary without compromising the Interface. We use Java.util package here, which defines a number of useful classes primarily collection classes that are useful for working with group of objects.
+JAVA API is a set of routines, protocols and tools for building software applications. It defines functionalities that are independent of their respective implementations, which allow definitions and implementations to vary without compromising the Interface. We use the method along with their parameters to set the configuration. 
 
-#### PACKAGES:
+#### METHOD SPECIFICATION:
+tagUniqueTextAnalyticsComponentsINJSON
 
-* for config.analysisConfig.get("Entity") == "TRUE"
-                             
-java.util.set Package is used here. This interface represents an unordered collection of objects that contains no duplicate elements. 
+**PARAMETERS:**
 
-* for config.analysisConfig.get("Topic") == "TRUE"
-                             
-java.util.TreeSet Package is used here. This class implements SortedSet, provides support for all optional methods and guarantees that the elements of the set can be enumerated in ascending order.
+* String sDoc
+* TAConfig config
 
-* for config.analysisConfig.get("Sentiment") == "TRUE"
-                             
-java.util.TreeSet Package is used here.
+**INSTANTIATION:**
+
+* TAConfig config = new TAConfig();
+* DocSentObject doc = tagTextAnalyticsComponents(sDoc, config);
+* DocumentObject docObject = aggregateDocumentComponentsFromSentences(doc);
+* EntityAPISet apiSet = EntityUtils.getEntitySet(docObject);
+
+**CONFIGURATION:**
+
+* config.analysisConfig.put("Entity", "TRUE");
+* config.analysisConfig.put("Sentiment", "TRUE");
+* config.analysisConfig.put("Topic", "TRUE"); 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
