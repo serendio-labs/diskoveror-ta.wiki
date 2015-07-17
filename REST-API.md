@@ -1,7 +1,5 @@
 The REST API is provided to the diskoveror-ta package using an App server built on Play Framework. The app server could be setup by using this package https://github.com/serendio-labs-stage/diskoveror-web-interface
 
-**RestAPI**
-
 It has the capability to extract the below data from any input text that is passed to it:
 
  * Basic Entities like Person,Organization etc.
