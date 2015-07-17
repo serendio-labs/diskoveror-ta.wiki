@@ -36,7 +36,7 @@ Text Analytics output :
       "south africa"
     ],
     "Person": [
-      "sachin tendulakar"
+      "sachin tendulkar"
     ]
   },
   "text_information": {
