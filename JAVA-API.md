@@ -11,18 +11,25 @@ public String tagUniqueTextAnalyticsComponentsINJSON(String sDoc, TAConfig confi
 * **config:** - The config parameters which needs to be passed
 
 
-**Example of using Java API to analyze given text :+1:** 
+**Example of using Java API to analyze given text :** 
 
 >  String example = "Sachin Tendulkar was the winner of Worldcup event in South AFrica during the year 2014"
+
 >  TextManager obj = new TextManager();
+
 >  TAConfig config = new TAConfig()
+
 >  config.analysisConfig.put("Entity", "TRUE")
+
 >  config.analysisConfig.put("Sentiment", "TRUE")
+
 >  config.analysisConfig.put("Topic", "TRUE")
+
 >  System.out.println(obj.tagUniqueTextAnalyticsComponentsINJSON(example, config))
 
 #### SAMPLE OUTPUT:
 Text Analytics output : 
+
 {
   "entity_general": {
     "Location": [
