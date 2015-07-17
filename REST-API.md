@@ -1,15 +1,12 @@
-The REST API is associated to the web-Interface. The following Link gives an overall picture of it.
-
-[SEE LINK](https://github.com/serendio-labs-stage/diskoveror-web-interface)
+The REST API is provided to the diskoveror-ta package using an App server built on Play Framework. The app server could be setup by using this package https://github.com/serendio-labs-stage/diskoveror-web-interface
 
 **RestAPI**
 
-A HTTP based Rest API is supported in this package. It has the capability to extract the below data from any input text that is passed to it:
+It has the capability to extract the below data from any input text that is passed to it:
 
-    Basic Entities like Person,Organization etc.
-    Life Science based entities like Protein, Genes etc.
-    Topic Identification of given text.
-    Sentiment extraction of given text.
+ * Basic Entities like Person,Organization etc.
+ * Topic Identification of given text.
+ * Sentiment extraction of given text.
 
 **Syntax**
 
