@@ -8,7 +8,7 @@ It has the capability to extract the below data from any input text that is pass
 
 **Syntax**
 
-<write out the full Post method and then  explain the parameters>
+Write out the full Post method and then  explain the parameters
 The components of a given text could be extracted by setting the below parameters and giving a post request to the API :
 
        analysis  - Extracts specific text analyics data from input text. (Mandatory)
