@@ -2,12 +2,13 @@ The REST API is provided to the diskoveror-ta package using an App server built 
 
 It has the capability to extract the below data from any input text that is passed to it:
 
- * Basic Entities like Person,Organization etc.
- * Topic Identification of given text.
- * Sentiment extraction of given text.
+ * Named Entities like Person, Organization, Location, Time, Date, Currency (please fill this out).
+ * Topic Identification.
+ * Sentiment analysis.
 
 **Syntax**
 
+<write out the full Post method and then  explain the parameters>
 The components of a given text could be extracted by setting the below parameters and giving a post request to the API :
 
        analysis  - Extracts specific text analyics data from input text. (Mandatory)
