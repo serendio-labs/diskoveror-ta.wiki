@@ -2,8 +2,8 @@ The command Line API provides a easy way to connect with the Text Analytics serv
 The command Line API can be fed with options such as analyze, text and file. The analyze option consists of components namely Entity, Sentiment, Topic, all. The analyze can be used with each of the components to give the text analytics output. The text refers to the text input given through command line. The file refers to the file input given through command line. 
 
 **Syntax**
-java <executable name>  -analyze entity|sentiment|topics|all -text <test string>
-java <executable name>  -analyze entity|sentiment|topics|all -file <test filename>
+java <executable name>  -analyze entity|sentiment|topics|keyword|all -text <test string>
+java <executable name>  -analyze entity|sentiment|topics|keyword|all -file <test filename>
 
 
 ---- show full example for the cases above  ------
@@ -12,7 +12,6 @@ java <executable name>  -analyze entity|sentiment|topics|all -file <test filenam
 
 Example Usage
 
-* 
 * -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
 
 **-file**
