@@ -25,6 +25,8 @@ public String tagUniqueTextAnalyticsComponentsINJSON(String sDoc, TAConfig confi
 
 >  config.analysisConfig.put("Topic", "TRUE")
 
+>  config.analysisConfig.put("Keyword", "TRUE")
+
 >  System.out.println(obj.tagUniqueTextAnalyticsComponentsINJSON(example, config))
 
 #### SAMPLE OUTPUT:
