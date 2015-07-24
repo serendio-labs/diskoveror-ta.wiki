@@ -16,7 +16,7 @@ The components of a given text could be extracted by setting the below parameter
        LSEntities (Returns Life Science entities)
        Sentiment (Gives the overall sentiment of the input text)
        Topics (Returns the categories to which the input belongs to)
-       Keyword (Returns keywords of the given input text)
+       Keyword (Returns keywords from the input text)
 **Example Usage:**
 
        analysis=All
