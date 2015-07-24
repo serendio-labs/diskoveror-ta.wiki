@@ -8,11 +8,11 @@ java <executable name>  -analyze entity|sentiment|topics|keyword|all -file <test
 
 ---- show full example for the cases above  ------
 **Example**:
->$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
+>$ java -Xmx2048m -jar diskoverorta-0.1.jar -analyze all -text "Sachin Tendulkar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
 
 Example Usage
 
-* -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
+* -text "Sachin Tendulkar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze all
 
 **-file**
 
@@ -45,7 +45,7 @@ Example Usage
   }
 }
 
-> $ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulakar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
+> $ java -Xmx2048m -jar diskoverorta-0.1.jar -text "Sachin Tendulkar was the winner in the Worldcup event at South Africa during the year 2014 :)" -analyze Entity
 
 #### Output 2
 
@@ -56,7 +56,7 @@ Text Analytics output :
       "south africa"
     ],
     "Person": [
-      "sachin tendulakar"
+      "sachin tendulkar"
     ]
   }
 }
