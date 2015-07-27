@@ -16,9 +16,7 @@ We've built and utilized the following components to make sure the right sentime
 
 Our sentiment extraction algorithm utilizes the above modules and assigns a score between -5 to 5 for a given input text, where -5 represents very negative and +5 represents very positive sentiment. Some examples of the sentiment extraction algorithm is provided below:
 
-![Sentiment Examples](/table.jpg "Sentiment Examples") 
-
-
+![Sentiment Examples](/https://github.com/serendio-labs/diskoveror-ta/blob/master/tables.jpg "Sentiment Examples") 
     
 ### **This module utilizes the below algorithms and tools**
 
