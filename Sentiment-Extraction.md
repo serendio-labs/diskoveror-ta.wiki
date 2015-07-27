@@ -14,7 +14,10 @@ We've built and utilized the following components to make sure the right sentime
 
   * Module for unified handling of different sources of text such as Blogs, Reviews and Tweets along with assigning variable scores for different parts of a given source such as Title, First Paragraph and Last Paragraph.
 
-Our sentiment extraction algorithm utilizes the above modules and assigns a score between -5 to 5 for a given input text, where -5 represents very negative and +5 represents very positive sentiment.
+Our sentiment extraction algorithm utilizes the above modules and assigns a score between -5 to 5 for a given input text, where -5 represents very negative and +5 represents very positive sentiment. Some examples of the sentiment extraction algorithm is provided below:
+
+![Sentiment Examples](/table.jpg "Sentiment Examples") 
+
 
     
 ### **This module utilizes the below algorithms and tools**
