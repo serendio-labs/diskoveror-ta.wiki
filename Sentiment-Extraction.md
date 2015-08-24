@@ -1,10 +1,10 @@
-Sentiment extraction is a complex task where a variety of factors needs to be taken into consideration for producing accurate results. After considerable research efforts, we've found that the following criteria determine the sentiment of a given text.
+Sentiment extraction is a complex task where a variety of factors needs to be taken into consideration for producing accurate results. After considerable research efforts, we've found that the following criteria determine the sentiment of a given text:
 
-  * Presence of Acronyms(LOL, OMG etc.), Emoticons ( :), (: etc. ) and Hashtags in social media text.
   * The domain in which the text is present such as Electronics, Movies, Books, Food etc.
   * The source of text which is to be analyzed such as Blogs, Reviews, Tweets etc.
+  * Presence of Acronyms (LOL, OMG etc.), Emoticons ( :), (: etc. ) and Hashtags in social media text.
 
-We've built and utilized the following components to make sure the right sentiment of a given text is extracted regardless of the Domain, Source or the presence of non standard text such as Emoticons.
+We have utilized the following components to make sure the right sentiment of a given text is extracted regardless of the Domain, Source or the presence of non standard text such as Emoticons.
 
   * A TextFilter to handle non standard text such as Internet Abbreviations ( LOL, ASAP ), Emoticons ( :) , (: ), Spelling variations and Hashtags.
 
@@ -18,7 +18,7 @@ Our sentiment extraction algorithm utilizes the above modules and assigns a scor
 
 ![Sentiment Examples](https://github.com/serendio-labs/diskoveror-ta/blob/master/tables.jpg)
     
-### **This module utilizes the below algorithms and tools**
+### **This module utilizes algorithms and tools show below:**
 
   *  Twokenize - Parse relevant part of Text from Tweets
   *  RAKE - Keyword extraction from given Text
