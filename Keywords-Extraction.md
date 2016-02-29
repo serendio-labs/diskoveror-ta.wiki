@@ -2,4 +2,4 @@ The keyword extraction module extracts the significant keywords present in a giv
 
 ###**Packages/Algorithms used**
 
-  *  RAKE
+  *  [RAKE](https://github.com/aneesha/RAKE)
